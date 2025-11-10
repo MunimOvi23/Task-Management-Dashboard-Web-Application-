@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dev Board</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+</head>
+<body class="bg-[#F4F7FF]">
+    <section class="flex justify-center p-2">
+        <nav class="w-full max-w-4xl h-12 bg-[#ffffff] shadow-md rounded-md px-4 py-3 flex items-center justify-between">
+            <div class="flex flex-row items-center gap-x-2">
+                <img class="max-w-8 max-h-8 object-cover" src="logo.png" alt="logo">
+                <h1 class="font-[Poppins] text-left">Dev<span class="font-[Poppins] text-left font-bold">Board</span></h1>
+            </div>
+
+            <div class="flex flex-row justify-around gap-x-5">
+                <div class="flex flex-row items-center gap-x-1.5 bg-[#F4F7FF] rounded-2xl px-2 py-1">
+                    <img class="w-4 h-4" src="checkbox.png" alt="checkbox">
+                    <h1 id="navBarCount" class="w-8 h-6 font-bold font-[Poppins] px-2">23</h1>
+                </div>
+
+                <div id="color-peaker" class="w-9 max-h-8 flex items-center bg-[#F4F7FF] rounded-full px-2">
+                    <img class="w-7 h-6" src="theme-btn.png" alt="theme">
+                </div>
+            </div>
+        </nav>
+    </section>
+
+    <section class="flex justify-center p-2">
+        <div class="w-full max-w-4xl mx-auto grid grid-cols-4 gap-3 ">
+            <div class="col-span-3 space-y-2 bg-white rounded-xl">
+                <div class="p-3  flex justify-between items-center gap-2 border-b-2 border-dashed">
+                    <div class="w-48 h-20 justify-center bg-[#F4F7FF] flex items-center gap-2 rounded-xl">
+                        <div class="bg-white text-white p-2 rounded-full">
+                            <img class="w-4 h-4" src="checkbox.png" class="w-6 h-6" alt="task">
+                        </div>
+                        <div>
+                            <p class="font-[Poppins] text-left font-medium text-[#00303C] opacity-80">Task Assigned</p>
+                            <h2 id="task-left" class="font-[Poppins] text-left font-bold text-xl">06</h2>
+                        </div>
+                    </div>
+
+                    <div class="w-74 bg-[linear-gradient(90deg,_#3752FD_0%,_#6C7FFA_53%,_#9BA8F8_100%)] text-white py-3 px-6 rounded-xl text-lg font-semibold flex gap-x-2 items-center">
+                        <img class="w-14 h-14" src="board.png" alt="board">
+                        <h1 id="new-page" class="font-[Poppins] text-left font-medium text-base cursor-pointer">Discover Something <br> New Today!</h1>
+                    </div>
+
+                    <div class="w-48 h-20 justify-center bg-[#F4F7FF] flex items-center gap-2 rounded-xl">
+                        <div class="bg-white text-white p-2 rounded-full">
+                            <img class="w-4 h-4" src="calender.png" alt="calender">
+                        </div>
+                        <div id="calender">
+                            <p class="font-[Poppins] text-left font-medium text-[#00303C] opacity-80">Wed,</p>
+                            <h2 class="font-[Poppins] text-left font-bold text-xl"><span id="months-in-year" class="font-[Poppins] text-left font-bold text-xl">Jul </span><span id="date-today" class="font-[Poppins] text-left font-bold text-xl">28 </span> <span id="year" class="font-[Poppins] text-left font-bold text-xl">2025</span></h2>
+                        </div>
+                    </div>
+                </div>
+                
+                
+                <div class="grid grid-cols-3 gap-3 px-2">
+                    <!-- Fix Mobile Button Issue  Card -->
+                    <div class="bg-[#F4F7FF] p-4 rounded-xl shadow-md">
+                        <div class=" pb-2 border-b-2 border-dashed">
+                            <h1 class="w-20 bg-white text-[#00303C] px-1.5 text-sm font-[Poppins] font-normal">ShopEase</h1>
+                            <h3 class="font-[Poppins] font-medium text-sm pt-2.5 pb-3.5">Fix Mobile Button Issue</h3>
+                            <p class="bg-white font-[Poppins] text-xs  rounded-lg p-2">Debug using Chrome DevTools, check for overlapping...</p>
+                        </div>
+                        <div class="flex flex-row gap-x-px">
+                            <div>
+                                <h1 class="font-[Poppins] text-left font-normal text-xs mt-2 text-[#00303C]">Deadline:</h1>
+                                <h1 class="font-[Poppins] text-left text-xs text-sm">21 March 2025</h1>
+                            </div>
+                            <div>
+                                <button class="tasks bg-[#3752FD] text-white text-sm px-3 py-1 rounded-md mt-3">Completed</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Add Dark Mode tasks -->
+                    <div class="bg-[#F4F7FF] p-4 rounded-xl shadow-md">
+                        <div class=" pb-2 border-b-2 border-dashed">
+                            <h1 class="w-20 bg-white text-[#00303C] px-1 text-sm font-[Poppins] font-normal">CloudSync</h1>
+                            <h3 class="font-[Poppins] font-medium text-sm pt-2.5 pb-3.5">Add Dark Mode</h3>
+                            <p class="bg-white font-[Poppins] text-xs  rounded-lg p-2">Store the user's preference in localStorage, update CSS varia...</p>
+                        </div>
+                        <div class="flex flex-row gap-x-px">
+                            <div>
+                                <h1 class="font-[Poppins] text-left font-normal text-xs mt-2 text-[#00303C]">Deadline:</h1>
+                                <h1 class="font-[Poppins] text-left text-xs text-sm">21 March 2025</h1>
+                            </div>
+                            <div>
+                                <button class="tasks bg-[#3752FD] text-white text-sm px-3 py-1 rounded-md mt-3">Completed</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Optimize  Home page Task -->
+                    <div class="bg-[#F4F7FF] p-4 rounded-xl shadow-md">
+                        <div class=" pb-2 border-b-2 border-dashed">
+                            <h1 class="w-20 bg-white text-[#00303C] px-1 text-sm font-[Poppins] font-normal">SwiftPay</h1>
+                            <h3 class="font-[Poppins] font-medium text-sm pt-2.5 pb-3.5">Optimize  Home page</h3>
+                            <p class="bg-white font-[Poppins] text-xs  rounded-lg p-2">Debug using Chrome DevTools, check for overlappin...</p>
+                        </div>
+                        <div class="flex flex-row gap-x-px">
+                            <div>
+                                <h1 class="font-[Poppins] text-left font-normal text-xs mt-2 text-[#00303C]">Deadline:</h1>
+                                <h1 class="font-[Poppins] text-left text-xs text-sm">21 March 2025</h1>
+                            </div>
+                            <div>
+                                <button class="tasks bg-[#3752FD] text-white text-sm px-3 py-1 rounded-md mt-3">Completed</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Add new emoji Task -->
+                    <div class="bg-[#F4F7FF] p-4 rounded-xl shadow-md">
+                        <div class=" pb-2 border-b-2 border-dashed">
+                            <h1 class="w-20 bg-white text-[#00303C] px-1 text-sm font-[Poppins] font-normal">Meta</h1>
+                            <h3 class="font-[Poppins] font-medium text-sm pt-2.5 pb-3.5">Add new emoji 🤲</h3>
+                            <p class="bg-white font-[Poppins] text-xs  rounded-lg p-2">Debug using Chrome DevTools, check for overlappin...</p>
+                        </div>
+                        <div class="flex flex-row gap-x-px">
+                            <div>
+                                <h1 class="font-[Poppins] text-left font-normal text-xs mt-2 text-[#00303C]">Deadline:</h1>
+                                <h1 class="font-[Poppins] text-left text-xs text-sm">21 March 2025</h1>
+                            </div>
+                            <div>
+                                <button class="tasks bg-[#3752FD] text-white text-sm px-3 py-1 rounded-md mt-3">Completed</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Integrate OpenAI API Task -->
+                    <div class="bg-[#F4F7FF] p-4 rounded-xl shadow-md">
+                        <div class=" pb-2 border-b-2 border-dashed">
+                            <h1 class="w-22 bg-white text-[#00303C] px-1 text-sm font-[Poppins] font-normal">Google LLC</h1>
+                            <h3 class="font-[Poppins] font-medium text-sm pt-2.5 pb-3.5">Integrate OpenAI API</h3>
+                            <p class="bg-white font-[Poppins] text-xs  rounded-lg p-2">Debug using Chrome DevTools, check for overlappin...</p>
+                        </div>
+                        <div class="flex flex-row gap-x-px">
+                            <div>
+                                <h1 class="font-[Poppins] text-left font-normal text-xs mt-2 text-[#00303C]">Deadline:</h1>
+                                <h1 class="font-[Poppins] text-left text-xs text-sm">21 March 2025</h1>
+                            </div>
+                            <div>
+                                <button class="tasks bg-[#3752FD] text-white text-sm px-3 py-1 rounded-md mt-3">Completed</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Glassdoar Task -->
+                    <div class="bg-[#F4F7FF] p-4 rounded-xl shadow-md">
+                        <div class=" pb-2 border-b-2 border-dashed">
+                            <h1 class="w-22 bg-white text-[#00303C] px-1 text-sm font-[Poppins] font-normal">Glassdoar</h1>
+                            <h3 class="font-[Poppins] font-medium text-sm pt-2.5 pb-3.5">Improve Job searching </h3>
+                            <p class="bg-white font-[Poppins] text-xs  rounded-lg p-2">Debug using Chrome DevTools, check for overlappin...</p>
+                        </div>
+                        <div class="flex flex-row gap-x-px">
+                            <div>
+                                <h1 class="font-[Poppins] text-left font-normal text-xs mt-2 text-[#00303C]">Deadline:</h1>
+                                <h1 class="font-[Poppins] text-left text-xs text-sm">21 March 2025</h1>
+                            </div>
+                            <div>
+                                <button class="tasks bg-[#3752FD] text-white text-sm px-3 py-1 rounded-md mt-3">Completed</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div>
+            <!--sidebar-->
+            <div class="bg-white p-3 rounded-xl shadow-md h-[685px]">
+                <div class="border-b-2 border-dashed pb-3">
+                    <div class="flex flex-row justify-center">
+                        <img class="w-4 h-4" src="activity.png" alt="activity">
+                        <h2 class="font-[Poppins] text-left font-medium text-sm">Activity Log</h2>
+                    </div>
+                    <div class="pt-2">
+                        <button id="history-clear" class="bg-[#3752FD] flex mx-auto text-white px-2 py-1 rounded-md font-[Poppins] text-left font-medium">Clear History</button>
+                    </div>
+                </div>
+                <div id="Histori-log" class="mt-4 text-gray-500 text-sm flex flex-col gap-y-2">
+                    <!-- <p class=" bg-[#F4F7FF] p-1 rounded-lg font-[Poppins] text-left font-normal opacity-70 text-[#000000] text-xs">You have completed the task Add Dark Mode at 12:48 PM</p>
+                    <p class=" bg-[#F4F7FF] p-1 rounded-lg font-[Poppins] text-left font-normal opacity-70 text-[#000000] text-xs">You have completed the task Add Dark Mode at 12:48 PM</p> -->
+                </div>
+            </div>
+            </div>
+        </div>
+    </section>
+
+
+    <script src="script.js"></script>
+    <script src="script1.js"></script>
+    <script src="script2.js"></script>
+</body>
+</html>
